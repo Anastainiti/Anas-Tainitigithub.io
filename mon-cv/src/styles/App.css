@@ -1,0 +1,100 @@
+.portfolio-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+}
+
+.header { text-align: center; margin-bottom: 50px; }
+.profile-photo { width: 140px; height: 140px; border-radius: 50%; border: 3px solid #007bff; object-fit: cover; }
+
+.skill-item { margin: 15px 0; }
+.skill-info { display: flex; justify-content: space-between; margin-bottom: 5px; font-weight: bold; }
+.progress-bg { background: #eee; height: 12px; border-radius: 6px; width: 100%; overflow: hidden; }
+/* التحريك غايديرو jQuery لهاد السطر */
+.skill-bar { background: #007bff; height: 100%; width: 0; border-radius: 6px; }
+
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; }
+.project-card { border: 1px solid #ddd; padding: 20px; border-radius: 10px; transition: 0.3s; }
+.project-card:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.tech-tag { background: #e1ecf4; color: #39739d; padding: 3px 10px; margin-right: 5px; font-size: 0.85em; border-radius: 4px; }
+.project-link { display: inline-block; margin-top: 15px; color: #007bff; text-decoration: none; font-weight: bold; }
+
+.formation-section { margin-top: 40px; }
+
+.formation-item {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.formation-header {
+  padding: 15px 20px;
+  background: #fff;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.formation-header:hover { background: #f0f7ff; }
+
+.formation-header h3 { margin: 0; font-size: 1.1em; color: #333; }
+.formation-header span { color: #007bff; font-weight: normal; }
+
+.formation-details {
+  padding: 15px 20px;
+  border-top: 1px solid #eee;
+  background: #fff;
+  color: #666;
+}
+
+.arrow {
+  transition: transform 0.3s;
+  display: inline-block;
+}
+
+.rotate { transform: rotate(180deg); }
+.contact-links a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.contact-links a i {
+  margin-right: 8px;
+  color: #007bff;
+}
+
+.contact-links a:hover { color: #007bff; }
+.formation-item {
+  border: 1px solid #eee;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #fff;
+}
+.formation-header {
+  padding: 15px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  background: #fcfcfc;
+}
+.formation-details {
+  padding: 15px;
+  background: #f9f9f9;
+  border-top: 1px solid #eee;
+}
+.rotate {
+  transform: rotate(180deg);
+}
+.arrow {
+  transition: 0.3s;
+  color: #007bff;
+}
