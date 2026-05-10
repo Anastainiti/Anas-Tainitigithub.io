@@ -1,13 +1,13 @@
 export const cvData = {
   header: {
     nom: "TAINITI ANAS",
-    titre: "Étudiant S4 Informatique",
+    titre: "Étudiant S4 Informatique (SINF)",
     email: "a.tainiti9905@uca.ac.ma",
     linkedin: "https://www.linkedin.com/in/anas-tainiti-8a4926329",
     github: "https://github.com/Anastainiti",
     photo: "/photo.png" 
   },
-  apropos: "Étudiant passionné en S4 Informatique à la faculté des science semlalia . J'ai développé de solides compétences en C++ et en développement Web. Mon objectif est de concevoir des solutions innovantes tout en approfondissant mes connaissances en React et jQuery.",
+  apropos: "Étudiant passionné en S4 Informatique (SINF) à la Faculté des Sciences Semlalia. J'ai développé de solides compétences en C++ et en développement Web. Mon objectif est de concevoir des solutions innovantes tout en approfondissant mes connaissances en React et jQuery.",
   
   skills: [
     { name: "C++ / SFML", level: "85%" },
@@ -17,21 +17,20 @@ export const cvData = {
     { name: "jQuery", level: "70%" }
   ],
 
-  // هاد السيكشن هي اللي كانت ناقصاك وهي اللي مسببة الصفحة البيضاء
   formation: [
     {
       id: 1,
-      diplome: "Licence en Informatique (S4)",
+      diplome: "Diplôme d'Études Universitaires Générales (DEUG) - SINF",
       etablissement: "Faculté des Sciences Semlalia, Marrakech",
-      annee: "2024 - Présent",
-      details: "Spécialisation en développement web et algorithmique."
+      annee: "2023 - Présent (En cours)", 
+      details: "Spécialisation en Informatique. Études approfondies en algorithmique, développement web et systèmes d'exploitation."
     },
     {
       id: 2,
       diplome: "Baccalauréat Sciences Mathématiques",
-      etablissement: "Votre Lycée",
-      annee: "2022",
-      details: "Mention Très Bien."
+      etablissement: "Lycée Almasira Elkhadra, Marrakech",
+      annee: "2023",
+      details: "Mention Bien."
     }
   ],
 
